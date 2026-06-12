@@ -1,0 +1,23 @@
+# Vivado generated/project files
+*.jou
+*.log
+*.str
+*.xpr
+*.runs/
+*.cache/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.srcs/
+*.gen/
+*.tmp/
+
+# Simulation generated
+xsim.dir/
+*.wdb
+*.vcd
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
