@@ -18,7 +18,7 @@
 // Additional Comments:
 // 
 //////////////////////////////////////////////////////////////////////////////////
-
+// top-level module wiring stream_source -> processing_stage -> pipeline3
 
 module top(
     input clk,

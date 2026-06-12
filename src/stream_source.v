@@ -33,7 +33,7 @@ reg [WIDTH-1:0] counter;
 
 always @(posedge clk) begin
     if (rst) begin
-        counter <= 0;
+        counter <= 232;
     end else begin
         counter <= counter + 1;
     end

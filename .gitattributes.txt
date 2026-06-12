@@ -1,0 +1,16 @@
+# Normalize text files
+* text=auto
+
+# HDL/source files should use LF line endings
+*.v text eol=lf
+*.sv text eol=lf
+*.svh text eol=lf
+*.xdc text eol=lf
+*.tcl text eol=lf
+*.md text eol=lf
+
+# Images are binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
